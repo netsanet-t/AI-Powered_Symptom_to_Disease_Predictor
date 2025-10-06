@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Virtual environment
+health_ai_env/
+venv/
+.env/
+
+# Model & data files
+*.pt
+*.pkl
+*.h5
+*.ckpt
+*.csv
+*.npy
+*.npz
+*.safetensors
+
+# Streamlit cache
+.streamlit/
+
