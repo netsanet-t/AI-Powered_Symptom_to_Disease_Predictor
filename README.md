@@ -16,13 +16,14 @@ An interactive AI web application that predicts possible diseases based on user-
 
 ## Project Structure
 
+```bash
 AI-Powered_Symptom_to_Disease_Predictor/
 │
 ├─ app.py # Streamlit web app
 ├─ symptom_disease_bert/ # Fine-tuned BERT model folder
 ├─ label_encoder.pkl # LabelEncoder for disease names
 └─ README.md
-
+```
 
 ---
 
