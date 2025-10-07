@@ -21,11 +21,8 @@ AI-Powered_Symptom_to_Disease_Predictor/
 ├─ app.py # Streamlit web app
 ├─ symptom_disease_bert/ # Fine-tuned BERT model folder
 ├─ label_encoder.pkl # LabelEncoder for disease names
-├─ README.md
-└─ requirements.txt # (Optional) List of dependencies
+└─ README.md
 
-yaml
-Copy code
 
 ---
 
@@ -37,31 +34,31 @@ Copy code
 
 ```bash
 python -m venv health_ai_env
+```
 Activate the environment:
 
-powershell
-Copy code
-# PowerShell
+```bash
 .\health_ai_env\Scripts\Activate.ps1
 # Or if execution policy blocks it
 .\health_ai_env\Scripts\activate.bat
-Install dependencies:
+```
+## Install dependencies:
 
-bash
-Copy code
+```bash
 pip install --upgrade pip
 pip install streamlit torch transformers scikit-learn
-Running the App
-bash
-Copy code
+```
+## Running the App
+```bash
 streamlit run app.py
+```
 Open the browser at http://localhost:8501.
 
 Enter symptoms (comma or space separated).
 
 View top 3 predicted diseases with confidence scores and health advice.
 
-How It Works
+## How It Works
 User inputs symptoms in natural language.
 
 BERT tokenizer converts the text into tokens.
@@ -72,15 +69,12 @@ Softmax converts logits to probabilities.
 
 Top 3 predictions are displayed with advice.
 
-Adding More Diseases
-Update the recommendations dictionary in app.py with new disease names and corresponding advice.
-
-Requirements
+## Requirements
 Python 3.9+ (64-bit recommended)
 
 Windows, Linux, or macOS
 
-Packages:
+## Packages:
 
 streamlit
 
@@ -90,6 +84,6 @@ transformers
 
 scikit-learn
 
-Author
+## Author
 Netsanet Teklegiorgis Brhane
 GitHub: https://github.com/netsanet-t
